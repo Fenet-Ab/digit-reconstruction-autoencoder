@@ -245,10 +245,5 @@ ls outputs/figures/
 - **Pinned dependencies (`requirements.txt`, Python `3.12.3`):** `torch==2.16.0`, `numpy==2.5.5`, `pandas==3.1.2`, `matplotlib==3.11.2`, and optional `scikit-learn==1.10.0`.
 - **Assignment protocol note:** Present the **30-epoch** run as the primary frozen comparison; present the **100- and 200-epoch** runs clearly as extended-training follow-ups.
 
----
 
-## 7. References & AI Assistance
 
-- scikit-learn Digits dataset (`digits_autoencoder.csv`)
-- PyTorch Optimization Tutorial (`nn.MSELoss`, `torch.optim.Adam`, `DataLoader`)
-- **AI assistance disclosure:** *(Edit this note to accurately state how AI tools were used, following your course policy.)*
