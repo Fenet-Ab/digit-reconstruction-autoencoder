@@ -9,9 +9,9 @@ class Autoencoder(nn.Module):
 
         super().__init__()
 
-        # =================================
+     
         # Encoder
-        # =================================
+      
 
         self.encoder = nn.Sequential(
 
@@ -27,9 +27,9 @@ class Autoencoder(nn.Module):
 
         )
 
-        # =================================
+      
         # Decoder
-        # =================================
+     
 
         self.decoder = nn.Sequential(
 
@@ -58,9 +58,9 @@ class Autoencoder(nn.Module):
         return reconstructed
 
 
-# ==========================================
+
 # Count trainable parameters
-# ==========================================
+
 
 def count_parameters(model):
 
@@ -71,9 +71,9 @@ def count_parameters(model):
     )
 
 
-# ==========================================
+
 # Test all three architectures
-# ==========================================
+
 
 if __name__ == "__main__":
 

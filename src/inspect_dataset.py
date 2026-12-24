@@ -5,9 +5,9 @@ import pandas as pd
 import numpy as np 
 
 
-# ==========================================
+
 # 1. Dataset configuration
-# ==========================================
+
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = PROJECT_ROOT / "data" / "digits_autoencoder.csv"
@@ -25,9 +25,9 @@ PIXEL_COLUMNS = [
 METADATA_COLUMNS = ["sample_id", "split"]
 
 
-# ==========================================
+
 # 2. Load dataset
-# ==========================================
+
 
 def load_dataset(path):
     if not path.exists():
@@ -44,9 +44,9 @@ def load_dataset(path):
     return df
 
 
-# ==========================================
+
 # 3. Verify dataset structure
-# ==========================================
+
 
 def verify_structure(df):
 
@@ -85,9 +85,9 @@ def verify_structure(df):
     print("Column structure: PASSED")
 
 
-# ==========================================
+
 # 4. Verify dataset partitions
-# ==========================================
+
 
 def verify_splits(df):
 
@@ -104,9 +104,9 @@ def verify_splits(df):
     print("Partition counts: PASSED")
 
 
-# ==========================================
+
 # 5. Check missing values
-# ==========================================
+
 
 def verify_missing_values(df):
 
@@ -123,9 +123,9 @@ def verify_missing_values(df):
     print("Missing value check: PASSED")
 
 
-# ==========================================
+
 # 6. Check sample IDs
-# ==========================================
+
 
 def verify_sample_ids(df):
 
@@ -146,9 +146,9 @@ def verify_sample_ids(df):
     print("Sample ID check: PASSED")
 
 
-# ==========================================
+
 # 7. Verify pixel values
-# ==========================================
+
 
 def verify_pixels(df):
 
@@ -183,9 +183,9 @@ def verify_pixels(df):
     print("Pixel range and integer checks: PASSED")
 
 
-# ==========================================
+
 # 8. Display statistics
-# ==========================================
+
 
 def display_statistics(df):
 
@@ -198,9 +198,9 @@ def display_statistics(df):
     print(df.head(5))
 
 
-# ==========================================
+
 # 9. Run all checks
-# ==========================================
+
 
 def main():
 
