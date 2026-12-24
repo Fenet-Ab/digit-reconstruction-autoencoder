@@ -18,9 +18,9 @@ from experiments.config import (
 )
 
 
-# ==========================================
+
 # 1. TRAIN FOR ONE EPOCH
-# ==========================================
+
 
 def train_one_epoch(model, train_loader, criterion, optimizer, device):
 
@@ -57,9 +57,8 @@ def train_one_epoch(model, train_loader, criterion, optimizer, device):
     return total_loss / total_samples
 
 
-# ==========================================
 # 2. VALIDATE FOR ONE EPOCH
-# ==========================================
+
 
 def validate_one_epoch(model, val_loader, criterion, device):
 
@@ -86,9 +85,8 @@ def validate_one_epoch(model, val_loader, criterion, device):
     return total_loss / total_samples
 
 
-# ==========================================
 # 3. TRAIN ONE AUTOENCODER
-# ==========================================
+
 
 def train_autoencoder(
     latent_dim,
@@ -220,9 +218,8 @@ def train_autoencoder(
 
 
 
-# ==========================================
 # 4. RUN ALL THREE EXPERIMENTS
-# ==========================================
+
 
 if __name__ == "__main__":
 

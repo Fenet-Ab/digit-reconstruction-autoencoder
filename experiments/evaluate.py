@@ -281,8 +281,8 @@ def evaluate_models():
             {
                 "latent_dim": latent_dim,
                 "test_mse": (
-                    baseline_results[
-                        baseline_results["latent_dim"] == latent_dim
+                    baseline_results[ # type: ignore
+                        baseline_results["latent_dim"] == latent_dim # type: ignore
                     ]["reconstruction_mse"].mean()
                 )
             }

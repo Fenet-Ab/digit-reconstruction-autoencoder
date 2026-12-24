@@ -7,9 +7,9 @@ import torch
 from torch.utils.data import TensorDataset, DataLoader
 
 
-# ==========================================
+
 # 1. Configuration
-# ==========================================
+
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
@@ -24,9 +24,8 @@ PIXEL_COLUMNS = [
 BATCH_SIZE = 64
 
 
-# ==========================================
 # 2. Load and preprocess data
-# ==========================================
+
 
 def load_and_preprocess():
 
@@ -85,9 +84,9 @@ def load_and_preprocess():
     )
 
 
-# ==========================================
+
 # 3. Create DataLoaders
-# ==========================================
+
 
 def create_dataloaders(
     X_train,
@@ -126,9 +125,9 @@ def create_dataloaders(
     return train_loader, val_loader, test_loader
 
 
-# ==========================================
+
 # 4. Main execution
-# ==========================================
+
 
 if __name__ == "__main__":
 
